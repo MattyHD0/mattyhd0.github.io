@@ -73,6 +73,14 @@ header {
     border-bottom: #29292d solid 1px;
 }
 
+#notice-banner {
+    background-color: #f5c518;
+    color: #1a1a1e;
+    text-align: center;
+    font-weight: 600;
+    padding: 10px 16px;
+}
+
 #logo {
     height: 100%;
     color: #7289da;
